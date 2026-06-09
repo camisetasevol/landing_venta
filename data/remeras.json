@@ -1,0 +1,115 @@
+[
+  {
+    "id": 1,
+    "titulo": "Camiseta Argentina",
+    "descripcion": "Camiseta oficial de la selección argentina. Diseño clásico con los colores patrios.",
+    "categoria": "Selecciones",
+    "imagenes": [
+      "/images/1780961600452-prueba.png",
+      "/images/1780961591864-WhatsApp-Image-2026-06-01-at-14.55.07.jpeg",
+      "/images/1780961611532-WhatsApp-Image-2026-06-01-at-14.55.06.jpeg"
+    ],
+    "talles": [
+      "M",
+      "L",
+      "S"
+    ],
+    "precio": 45000,
+    "marketplaceLink": "https://www.facebook.com/marketplace/item/argentina-1"
+  },
+  {
+    "id": 2,
+    "titulo": "Camiseta Brasil",
+    "descripcion": "La famosa amarilla de Brasil. Perfecta para los fanáticos del fútbol brasileño.",
+    "categoria": "Selecciones",
+    "imagenes": [
+      "https://placehold.co/600x600/ffdf00/009c3b?text=Brasil+1",
+      "https://placehold.co/600x600/009c3b/ffffff?text=Brasil+2",
+      "https://placehold.co/600x600/ffdf00/009c3b?text=Brasil+3"
+    ],
+    "talles": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "precio": 42000,
+    "marketplaceLink": "https://www.facebook.com/marketplace/item/brasil-2"
+  },
+  {
+    "id": 3,
+    "titulo": "Camiseta Real Madrid",
+    "descripcion": "Camiseta blanca del Real Madrid. Elegancia y tradición del fútbol español.",
+    "categoria": "Clubes",
+    "imagenes": [
+      "https://placehold.co/600x600/ffffff/00529f?text=Real+Madrid+1",
+      "https://placehold.co/600x600/00529f/ffffff?text=Real+Madrid+2",
+      "https://placehold.co/600x600/ffffff/00529f?text=Real+Madrid+3"
+    ],
+    "talles": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "precio": 55000,
+    "marketplaceLink": "https://www.facebook.com/marketplace/item/real-madrid-3"
+  },
+  {
+    "id": 4,
+    "titulo": "Camiseta Barcelona",
+    "descripcion": "La icónica camiseta azulgrana del FC Barcelona. Pasión y estilo culé.",
+    "categoria": "Clubes",
+    "imagenes": [
+      "https://placehold.co/600x600/a50044/edbb00?text=Barcelona+1",
+      "https://placehold.co/600x600/edbb00/a50044?text=Barcelona+2",
+      "https://placehold.co/600x600/a50044/edbb00?text=Barcelona+3"
+    ],
+    "talles": [
+      "XL",
+      "L",
+      "M",
+      "S"
+    ],
+    "precio": 52000,
+    "marketplaceLink": "https://www.facebook.com/marketplace/item/barcelona-4"
+  },
+  {
+    "id": 5,
+    "titulo": "Camiseta Manchester United",
+    "descripcion": "Camiseta roja del Manchester United. Historia y gloria del fútbol inglés.",
+    "categoria": "Clubes",
+    "imagenes": [
+      "https://placehold.co/600x600/da291c/ffffff?text=Man+United+1",
+      "https://placehold.co/600x600/ffffff/000000?text=Man+United+2",
+      "https://placehold.co/600x600/da291c/ffffff?text=Man+United+3"
+    ],
+    "talles": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "precio": 58000,
+    "marketplaceLink": "https://www.facebook.com/marketplace/item/man-united-5"
+  },
+  {
+    "id": 6,
+    "titulo": "Camiseta River Plate",
+    "descripcion": "La banda roja y blanca. Camiseta oficial de River Plate para los millonarios.",
+    "categoria": "Argentina",
+    "imagenes": [
+      "https://placehold.co/600x600/ffffff/cc0000?text=River+Plate+1",
+      "https://placehold.co/600x600/cc0000/ffffff?text=River+Plate+2",
+      "https://placehold.co/600x600/ffffff/cc0000?text=River+Plate+3"
+    ],
+    "talles": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "precio": 48000,
+    "marketplaceLink": "https://www.facebook.com/marketplace/item/river-plate-6"
+  }
+]
